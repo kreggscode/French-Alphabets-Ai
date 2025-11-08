@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">French Alphabets AI</string>
+    <string name="home">Home</string>
+    <string name="alphabet">Alphabet</string>
+    <string name="accents">Accents</string>
+    <string name="words">Words</string>
+    <string name="scanner">Scanner</string>
+    <string name="chat">Chat</string>
+    <string name="ask_ai">Ask AI</string>
+    <string name="speak">Speak</string>
+    <string name="stop">Stop</string>
+    <string name="camera_permission_required">Camera permission is required for scanning</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="french_alphabets_ai">French Alphabets AI</string>
+    <string name="lalphabet_francais_ai">L\'Alphabet Français AI</string>
+</resources>
